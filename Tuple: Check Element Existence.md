@@ -10,8 +10,14 @@ To write a Python program that checks if the element `'n'` and the element `8` e
 4. Print the results.
 
 ## 🧾 Program
-Add code here
+```
+print("n" in tuplex)
+print("8" in tuplex)
+```
 
 ## Output
+<img width="1132" height="332" alt="image" src="https://github.com/user-attachments/assets/4eba098b-1bd2-4e1c-a79f-3d7148bb604d" />
+
 
 ## Result
+This program executed successfully.
